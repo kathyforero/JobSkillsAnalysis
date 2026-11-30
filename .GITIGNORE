@@ -1,2 +1,4 @@
 *.parquet
 *.gz
+__pycache__/
+validacion_roles/clave_NO_COMPARTIR.csv
